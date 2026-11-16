@@ -6,5 +6,6 @@ logs/
 .recommenders/
 crash-reports/
 bin/
-MarsSpoon.jar
 usercache.json
+**/altimeter/**/*.png
+*.jar
